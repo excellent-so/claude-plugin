@@ -1,0 +1,24 @@
+{
+  "name": "excellent-mcp-safety",
+  "version": "1.0.0",
+  "description": "Check an MCP server before you connect it: what it can read, write and delete, how it signs in, its risks, and the Claude Code permission rules that limit it.",
+  "author": {
+    "name": "Excellent Software",
+    "url": "https://www.excellent.so"
+  },
+  "homepage": "https://www.excellent.so/docs/mcp-connector",
+  "repository": "https://github.com/excellent-so/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "security",
+    "permissions",
+    "claude-code",
+    "mcp-servers"
+  ],
+  "privacyPolicyUrl": "https://www.excellent.so/privacy#mcp-connector",
+  "displayName": "Excellent MCP Safety",
+  "documentationUrl": "https://www.excellent.so/docs/mcp-connector",
+  "supportUrl": "https://www.excellent.so/docs/mcp-connector",
+  "termsOfServiceUrl": "https://www.excellent.so/terms"
+}

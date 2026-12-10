@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "excellent-mcp-safety": {
+      "type": "http",
+      "url": "https://www.excellent.so/api/mcp"
+    }
+  }
+}

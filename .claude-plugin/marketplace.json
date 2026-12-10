@@ -1,0 +1,15 @@
+{
+  "name": "excellent-software",
+  "description": "Excellent's plugins for Claude Code.",
+  "owner": {
+    "name": "Excellent Software",
+    "url": "https://www.excellent.so"
+  },
+  "plugins": [
+    {
+      "name": "excellent-mcp-safety",
+      "source": "./",
+      "description": "Check an MCP server before you connect it, and get the Claude Code rules that limit it."
+    }
+  ]
+}
