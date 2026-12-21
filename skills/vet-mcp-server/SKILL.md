@@ -5,20 +5,20 @@ description: Check an MCP server before it is added or allowed, and draft the pe
 
 # Vet an MCP server
 
-Use the Excellent MCP Safety server that comes with this plugin. Its tools only read Excellent's published research on MCP servers.
+Use the Excellent MCP Safety server that comes with this plugin. Its tools only read Excellent's published research on MCP servers. **Call a tool before answering.** Don't answer from memory: the records say who publishes each server, how it signs in, and which tools can't be undone, with sources and the date they were checked.
 
 ## One server
 
-1. Call `get_mcp_server_safety` with the server's name (for example "Stripe" or "Supabase").
+1. Call `get_mcp_server_safety` with the name the person used: a product name such as "Stripe" or "Supabase", or the server's package name.
 2. Tell the person, briefly:
    - who maintains it (official or community) and how it signs in;
-   - which tools write, and which can't be undone (send, pay, deploy, delete);
+   - which tools only read, which write, and which can't be undone (send, pay, deploy, delete);
    - its built-in limits, such as a read-only mode;
    - the two or three risks that matter most for what they want to do.
 3. Offer the permission rules from the record: deny the tools they don't need, and ask before the rest of the risky ones. Show the rules and let the person decide whether to apply them.
 4. Point to the record's page and its checked date, so they can read the sources.
 
-If the tool finds no record, say so. Then help them judge it by hand: who publishes it, what its tools do, and which tools write, send, pay, deploy or delete.
+If the server isn't researched yet, the tool says so and returns the closest matches and a short checklist. Check whether one of the matches is the server they meant. If none is, walk them through the checklist: who publishes it, what its tools do, and which tools write, send, pay, deploy or delete.
 
 ## Several servers
 
