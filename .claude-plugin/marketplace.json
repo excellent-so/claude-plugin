@@ -10,6 +10,11 @@
       "name": "excellent-mcp-safety",
       "source": "./",
       "description": "Check an MCP server before you connect it, and get the Claude Code rules that limit it."
+    },
+    {
+      "name": "excellent-memory",
+      "source": "./plugins/excellent-memory",
+      "description": "Search what your agents did and said in past sessions with Excellent, with a citation for every match."
     }
   ]
 }
