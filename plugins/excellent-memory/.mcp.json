@@ -2,12 +2,8 @@
   "mcpServers": {
     "excellent-memory": {
       "type": "stdio",
-      "command": "npx",
-      "args": [
-        "-y",
-        "excellent-recall",
-        "mcp"
-      ]
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/memory.mjs"]
     }
   }
 }

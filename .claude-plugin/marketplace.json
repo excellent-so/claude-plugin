@@ -14,7 +14,7 @@
     {
       "name": "excellent-memory",
       "source": "./plugins/excellent-memory",
-      "description": "Search what your agents did and said in past sessions with Excellent, with a citation for every match."
+      "description": "Give Claude Code the memory of every past agent session on your computer, with a citation for every match."
     }
   ]
 }
